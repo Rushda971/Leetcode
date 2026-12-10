@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Rushda971/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0118-pascals-triangle](https://github.com/Rushda971/Leetcode/tree/master/0118-pascals-triangle) |
+| [0136-single-number](https://github.com/Rushda971/Leetcode/tree/master/0136-single-number) |
 ## String
 |  |
 | ------- |
@@ -37,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Rushda971/Leetcode/tree/master/0020-valid-parentheses) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Rushda971/Leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
